@@ -1,0 +1,13 @@
+{
+
+"name": "purple",
+
+"dataColors": [ "#e1e2e2", "#b3cec7", "#89b9b8", "#6597a5", "#466f90", "#2d467c", "#181f67" ],
+
+"background":"#FFFFFF",
+
+"foreground": "#1b7eac",
+
+"tableAccent":"#5cbae5"
+
+}
