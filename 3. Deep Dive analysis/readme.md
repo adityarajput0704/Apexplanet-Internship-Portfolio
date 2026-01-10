@@ -96,7 +96,7 @@ was developed to surface key insights and allow dynamic exploration.
 All visuals dynamically respond to applied filters, enabling focused business exploration.
 
 ---
-  ![Dashboard](/3.%20Deep%20Dive%20analysis/assets/Power_bi_Dashboard.png)
+  ![Dashboard](/3.%20Deep%20Dive%20analysis/assets/Dashboard_ss.png)
 ## Key Business Insights
 
 - Revenue performance is driven by transaction volume rather than exceptionally high order values.
