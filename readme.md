@@ -22,7 +22,11 @@ ApexPlanet-Data-Analytics-Internship/
 │   ├── sql/
 │   ├── dashboard/
 │   └── assets/
-├── Task_3_... (upcoming)
+├── Task_3_/
+|   ├── README.md                     # Detailed Task 3 report
+│   ├── notebooks/
+│   ├── power bi/
+│   └── assets/
 └── Task_4_... (upcoming)
 └── Task_5_... (upcoming)
 ```
@@ -52,8 +56,16 @@ ApexPlanet-Data-Analytics-Internship/
 
 ---
 
+### Task 3: Deep-Dive Analysis & Interactive Dashboarding
+- Definition of core business KPIs using DAX
+- Deep-dive customer segmentation based on revenue contribution
+- Analysis of category performance, payment methods, discounts, and sales trends
+- Development of an interactive Power BI dashboard with dynamic filters
+- Business-focused insights for decision-making and performance monitoring
+
+📄 Detailed report: `Task_3_Deep_Dive_Analysis_and_Dashboard/README.md`
+
 ### Upcoming Tasks
-- Task 3: Intensive dashboard development and KPI deep-dive
 - Task 4: Data storytelling and statistical validation
 - Task 5: Capstone integration and portfolio finalization
 
