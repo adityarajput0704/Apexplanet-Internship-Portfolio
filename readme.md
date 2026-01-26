@@ -65,11 +65,37 @@ ApexPlanet-Data-Analytics-Internship/
 
 📄 Detailed report: `Task_3_Deep_Dive_Analysis_and_Dashboard/README.md`
 
-### Upcoming Tasks
-- Task 4: Data storytelling and statistical validation
-- Task 5: Capstone integration and portfolio finalization
+---
 
-(Tasks will be added incrementally as the internship progresses.)
+### Task 4: Data Storytelling & Statistical Validation
+This task focused on synthesizing insights from previous analytical stages into a cohesive, business-oriented narrative and validating key findings using statistical methods.
+
+The analysis was structured to clearly communicate business context, insights, and implications while ensuring analytical conclusions were supported by statistical evidence. A formal hypothesis was defined and tested to evaluate the impact of discount application on customer spending behavior. Statistical validation strengthened decision-making confidence and reduced reliance on descriptive observations alone.
+
+Key components included:
+- Translating exploratory and dashboard insights into a structured business story
+- Framing and testing a business hypothesis using statistical methods
+- Interpreting statistical results in a business context
+- Developing a final presentation focused on decision-oriented insights
+
+📄 Detailed report: `Task_4_Data_Storytelling_Statistical_Validation/README.md`
+
+---
+
+### Task 5: Capstone Integration & Portfolio Finalization
+The final task consolidated all internship work into a single, polished portfolio designed for professional presentation and review. The objective was to present a complete end-to-end analytics workflow, demonstrating technical skills, business understanding, and communication clarity.
+
+This task emphasized organization, consistency, and accessibility of all deliverables, ensuring the project could be easily reviewed by recruiters or stakeholders.
+
+Key components included:
+- Creation of a master portfolio repository
+- Integration of all task-level documentation and outputs
+- Final refinement of presentation materials
+- Portfolio-level review for clarity, consistency, and professionalism
+
+The completed portfolio serves as a comprehensive showcase of data analysis, business intelligence, dashboard development, storytelling, and statistical validation skills.
+
+📄 Portfolio overview: `Aditya-Data-Analytics-Internship-Portfolio`
 
 ---
 
