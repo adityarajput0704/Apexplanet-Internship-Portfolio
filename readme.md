@@ -27,8 +27,12 @@ ApexPlanet-Data-Analytics-Internship/
 │   ├── notebooks/
 │   ├── power bi/
 │   └── assets/
-└── Task_4_... (upcoming)
-└── Task_5_... (upcoming)
+|── Task_4_/
+|   ├── README.md                     # Detailed Task 4 report
+│   ├── hypothesis.ipynb
+|   ├── Data storytelling and Statistical validation.pptx               # PPT
+│   
+└── Task_5_/ 
 ```
 ---
 
